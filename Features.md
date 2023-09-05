@@ -1,12 +1,4 @@
 # Landing Page
-## Responsive layout
-### Shows a tooltip on
-hover over a spot tile.
-Name of the spot is in
-the tooltip's text.
-### Click anywhere
-on a spot tile to
-go to spot details
 
 ![Screenshot 2023-09-05 at 1 18 35 PM](https://github.com/carlosstich/BitBnB/assets/55888481/77790148-df9a-42e5-8ee0-4c16486bafb9)
 
